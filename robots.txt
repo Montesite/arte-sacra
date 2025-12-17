@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://www.elsonmtaartesacra.com.br/sitemap.xml

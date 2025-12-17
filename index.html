@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>ELSONMTA - Arte Sacra | Referência em Arte Religiosa</title>
+    <meta name="description"
+        content="ELSONMTA - Arte Sacra. Referência Nacional em Arte Sacra. Fabricação de artigos religiosos, altares e peças em madeira com tradição e qualidade.">
+
+    <!-- Open Graph Tags -->
+    <meta property="og:title" content="ELSONMTA - Arte Sacra | Referência em Arte Religiosa">
+    <meta property="og:description"
+        content="ELSONMTA - Arte Sacra. Referência Nacional em Arte Sacra. Fabricação de artigos religiosos, altares e peças em madeira com tradição e qualidade.">
+    <meta property="og:image" content="https://www.elsonmtaartesacra.com.br/logo.jpg">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.elsonmtaartesacra.com.br/">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/jpeg" href="logo.png">
+
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Spline+Sans:wght@300;400;500;600;700&amp;family=Noto+Sans:wght@400;500;700&amp;family=Playfair+Display:ital,wght@0,400;0,700;1,400&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#8D4E18",
+                        "primary-dark": "#5e330e",
+                        "background-light": "#ffffff",
+                        "background-dark": "#1F1A17", "surface-dark": "#2C2520",
+                        "surface-light": "#F9F6F4", "border-dark": "#3E322C",
+                        "border-light": "#E5E7EB",
+                        "accent": "#D4AF37"
+                    },
+                    fontFamily: {
+                        "display": ["Playfair Display", "serif"],
+                        "body": ["Noto Sans", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                    animation: {
+                        'fade-in-up': 'fadeInUp 0.8s ease-out forwards',
+                        'float': 'float 3s ease-in-out infinite',
+                    },
+                    keyframes: {
+                        fadeInUp: {
+                            '0%': { opacity: '0', transform: 'translateY(20px)' },
+                            '100%': { opacity: '1', transform: 'translateY(0)' },
+                        },
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0)' },
+                            '50%': { transform: 'translateY(-10px)' },
+                        }
+                    }
+                },
+            },
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+        .text-shadow {
+            text-shadow: 0 2px 4px rgba(0,0,0,0.5);
+        }
+    }
+</style>
+</head>
+
+<body class="font-body bg-background-light text-[#1F1A17] antialiased overflow-x-hidden">
+    <nav class="fixed top-0 left-0 right-0 z-50 bg-[#934c1e]/95 backdrop-blur-md border-b border-[#3E322C] transition-transform duration-300 -translate-y-full"
+        id="main-nav">
+        <div class="max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-24">
+                <div class="flex items-center gap-3">
+                    <!-- Using logo.jpg as requested -->
+                    <img src="logo.png" alt="Arte Sacra Logo" class="h-16 w-auto rounded-md">
+                </div>
+                <div class="hidden md:flex items-center gap-8">
+                    <a class="text-sm font-medium text-gray-300 hover:text-accent transition-colors"
+                        href="#inicio">Início</a>
+                    <a class="text-sm font-medium text-gray-300 hover:text-accent transition-colors" href="#sobre">Sobre
+                        Nós</a>
+                    <a class="text-sm font-medium text-gray-300 hover:text-accent transition-colors"
+                        href="#produtos">Produtos e Serviços</a>
+                    <a class="text-sm font-medium text-gray-300 hover:text-accent transition-colors"
+                        href="vitrine.html">Vitrine</a>
+                    <a class="text-sm font-medium text-gray-300 hover:text-accent transition-colors"
+                        href="#contato">Contato</a>
+                    <a class="bg-primary hover:bg-primary-dark text-white px-6 py-2.5 rounded-full text-sm font-bold transition-all shadow-lg shadow-primary/20"
+                        href="#contato">
+                        Fale Conosco
+                    </a>
+                </div>
+                <button class="md:hidden p-2 text-gray-300 hover:text-white menu-toggle">
+                    <span class="material-symbols-outlined">menu</span>
+                </button>
+            </div>
+            <!-- Mobile Menu -->
+            <div class="hidden md:hidden absolute top-24 left-0 w-full bg-[#1F1A17] border-b border-[#3E322C] p-4 flex-col gap-4 text-center"
+                id="mobile-menu">
+                <a class="text-sm font-medium text-gray-300 hover:text-accent transition-colors block py-2"
+                    href="#inicio">Início</a>
+                <a class="text-sm font-medium text-gray-300 hover:text-accent transition-colors block py-2"
+                    href="#sobre">Sobre Nós</a>
+                <a class="text-sm font-medium text-gray-300 hover:text-accent transition-colors block py-2"
+                    href="#produtos">Produtos</a>
+                <a class="text-sm font-medium text-gray-300 hover:text-accent transition-colors block py-2"
+                    href="vitrine.html">Vitrine</a>
+                <a class="text-sm font-medium text-gray-300 hover:text-accent transition-colors block py-2"
+                    href="#contato">Contato</a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="relative min-h-screen flex items-start justify-center pt-20 pb-20" id="inicio">
+        <div class="absolute inset-0 z-0">
+            <div class="absolute inset-0 bg-gradient-to-b from-[#1F1A17]/80 via-[#1F1A17]/50 to-[#1F1A17] z-10"></div>
+            <!-- Using provided hero.png -->
+            <div class="w-full h-full bg-cover bg-center" style="background-image: url('hero.png');">
+            </div>
+        </div>
+        <div class="relative z-20 container mx-auto px-4 sm:px-6 lg:px-8 text-center max-w-4xl">
+            <div
+                class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/10 backdrop-blur-sm border border-white/20 mb-8 animate-fade-in-up">
+                <span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
+                <span class="text-sm font-medium text-white/90">Referência Nacional em Arte Sacra</span>
+            </div>
+            <h1
+                class="font-display text-5xl sm:text-6xl md:text-7xl font-bold text-white leading-[1.1] tracking-tight mb-6 drop-shadow-lg">
+                Arte Sacra <br />
+                <span class="text-transparent bg-clip-text bg-gradient-to-r from-primary via-accent to-primary">ELSON
+                    MTA</span>
+            </h1>
+            <!-- Slogan re-verified -->
+            <p class="text-lg text-gray-100 font-medium mb-4 tracking-wide uppercase shadow-black drop-shadow-md">
+                Referência Nacional em Arte Sacra
+            </p>
+            <p class="text-lg sm:text-xl text-gray-200 mb-8 max-w-2xl mx-auto leading-relaxed font-light text-shadow">
+                "Levar a Nossa Senhora a todos os Lares do mundo!"
+                <br>
+                Fabricação de artigos religiosos com tradição e qualidade.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+                <a class="w-full sm:w-auto px-8 py-4 bg-primary text-white font-bold rounded-full hover:bg-primary-dark transition-all flex items-center justify-center gap-2 shadow-[0_0_20px_rgba(141,78,24,0.4)]"
+                    href="#produtos">
+                    Nossos Produtos
+                    <span class="material-symbols-outlined text-sm">arrow_forward</span>
+                </a>
+                <a class="w-full sm:w-auto px-8 py-4 bg-white/10 text-white font-semibold rounded-full hover:bg-white/20 backdrop-blur-sm border border-white/20 transition-all flex items-center justify-center gap-2"
+                    href="#sobre">
+                    Nossa História
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sobre Nós -->
+    <section class="py-24 bg-[url('church.jpg')] bg-fixed bg-cover bg-center relative overflow-hidden" id="sobre">
+        <div
+            class="absolute top-0 right-0 w-1/3 h-full bg-gradient-to-l from-primary/5 to-transparent pointer-events-none">
+        </div>
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+                <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 items-start">
+                    <div class="col-span-1 lg:col-span-2 space-y-8">
+                        <div class="bg-white/95 backdrop-blur-sm p-8 rounded-2xl shadow-xl border border-primary/20">
+                            <h2 class="text-primary font-bold tracking-wider uppercase text-sm mb-2">Sobre Nós</h2>
+                            <h3 class="font-display text-3xl md:text-4xl font-bold text-[#1F1A17] mb-8 leading-tight">
+                                Referência em Arte Sacra e Produtos Religiosos
+                            </h3>
+
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                                <!-- Block 1 -->
+                                <div>
+                                    <h4
+                                        class="text-primary font-display text-xl font-bold mb-3 border-b border-primary/20 pb-2">
+                                        A Origem (1989)</h4>
+                                    <p class="text-gray-700 leading-relaxed text-base mb-4">
+                                        A ELSONMTA - ARTE SACRA teve início no ano de 1989 com o incentivo do Sr. Ayrton
+                                        Biacchi,
+                                        marceneiro e comerciante de Faxinal do Soturno-RS com mais de 50 anos de
+                                        trabalho no ramo.
+                                        Iniciamos anexos à Fábrica de móveis e nos voltamos para atender a demanda de
+                                        Santa Maria
+                                        e região central.
+                                    </p>
+                                </div>
+                                <!-- Block 2 -->
+                                <div>
+                                    <h4
+                                        class="text-primary font-display text-xl font-bold mb-3 border-b border-primary/20 pb-2">
+                                        Expansão (1998)</h4>
+                                    <p class="text-gray-700 leading-relaxed text-base mb-4">
+                                        Adquirimos uma área de 1.750 m² para construção de estabelecimento próprio.
+                                        Iniciamos a fábrica
+                                        projetada para produção em série, focada na linha exclusiva da Mãe, Rainha e
+                                        Vencedora
+                                        Três Vezes Admirável de Schoenstatt.
+                                    </p>
+                                </div>
+                                <!-- Block 3 -->
+                                <div>
+                                    <h4
+                                        class="text-primary font-display text-xl font-bold mb-3 border-b border-primary/20 pb-2">
+                                        O Significado</h4>
+                                    <p class="text-gray-700 leading-relaxed text-base mb-4">
+                                        ELSON MTA deriva do nome do artesão Elson Biacchi e da Mãe Três Vezes Admirável
+                                        (MTA).
+                                        Para nós, ARTE SACRA deve expressar ao máximo o sentimento da Fé nas obras
+                                        Cristãs e favorecer a Liturgia.
+                                    </p>
+                                </div>
+                                <!-- Block 4 -->
+                                <div>
+                                    <h4
+                                        class="text-primary font-display text-xl font-bold mb-3 border-b border-primary/20 pb-2">
+                                        Futuro (2026)</h4>
+                                    <p class="text-gray-700 leading-relaxed text-base mb-4">
+                                        Desde 2000 no digital, projetamos a ELSONMTA para o futuro com nova versão do
+                                        site em 2026,
+                                        disponibilizando toda a variedade de produtos criados e comercializados com
+                                        tradição e qualidade.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Cards Mission/Vision/Values -->
+                    <div class="col-span-1 border-l-0 lg:border-l border-white/20 pl-0 lg:pl-8">
+                        <div class="grid grid-cols-1 gap-6">
+                            <div
+                                class="bg-surface-light border border-gray-200 p-6 rounded-2xl group hover:border-primary/30 transition-all duration-300 shadow-sm hover:shadow-2xl hover:-translate-y-2">
+                                <div class="flex items-center gap-4 mb-2">
+                                    <div
+                                        class="size-10 rounded-full bg-primary/10 flex items-center justify-center text-primary">
+                                        <span class="material-symbols-outlined">visibility</span>
+                                    </div>
+                                    <h4 class="text-[#1F1A17] font-bold text-xl">Visão</h4>
+                                </div>
+                                <p class="text-gray-600">Ser referência em arte sacra, fabricando e comercializando os
+                                    melhores produtos com preço acessível e significado.</p>
+                            </div>
+
+                            <div
+                                class="bg-surface-light border border-gray-200 p-6 rounded-2xl group hover:border-primary/30 transition-all duration-300 shadow-sm hover:shadow-2xl hover:-translate-y-2">
+                                <div class="flex items-center gap-4 mb-2">
+                                    <div
+                                        class="size-10 rounded-full bg-primary/10 flex items-center justify-center text-primary">
+                                        <span class="material-symbols-outlined">flag</span>
+                                    </div>
+                                    <h4 class="text-[#1F1A17] font-bold text-xl">Missão</h4>
+                                </div>
+                                <p class="text-gray-600">Levar a Nossa Senhora a todos os Lares do mundo!</p>
+                            </div>
+
+                            <div
+                                class="bg-surface-light border border-gray-200 p-6 rounded-2xl group hover:border-primary/30 transition-all duration-300 shadow-sm hover:shadow-2xl hover:-translate-y-2">
+                                <div class="flex items-center gap-4 mb-2">
+                                    <div
+                                        class="size-10 rounded-full bg-primary/10 flex items-center justify-center text-primary">
+                                        <span class="material-symbols-outlined">favorite</span>
+                                    </div>
+                                    <h4 class="text-[#1F1A17] font-bold text-xl">Valores</h4>
+                                </div>
+                                <ul class="text-gray-600 list-disc list-inside">
+                                    <li>Seguir os mandamentos;</li>
+                                    <li>Primar pela ética e responsabilidade;</li>
+                                    <li>Aceitar os desafios que Deus nos envia com amor.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+    </section>
+
+    <!-- Nossa História (Detail) can be included in About or separate. Merged above. -->
+
+    <!-- Produtos -->
+    <section class="py-24 bg-[#F5F2F0]" id="produtos">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-primary font-bold tracking-wider uppercase text-sm mb-2">Nossos Produtos</h2>
+                <h3 class="font-display text-3xl md:text-4xl font-bold text-[#1F1A17] mb-6">Artigos Religiosos e
+                    Litúrgicos</h3>
+                <p class="text-gray-600">Atuamos no mercado de artigos religiosos Católicos, Santuários, livrarias,
+                    Congregações e Organizações. Artigos Religiosos divididos por categorias e sub categorias.</p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-2 gap-8 max-w-5xl mx-auto">
+                <!-- Card 1 -->
+                <div
+                    class="group relative overflow-hidden rounded-2xl cursor-pointer shadow-md hover:shadow-xl transition-all h-96">
+                    <div class="w-full h-full bg-cover bg-bottom group-hover:scale-110 transition-transform duration-500"
+                        style="background-image: url('church-altar.jpg');">
+                    </div>
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent flex flex-col justify-end p-8">
+                        <h4 class="text-2xl font-bold text-white mb-2">Altares e Portas</h4>
+                        <p class="text-gray-200">Construções e reformas de Altares e Portas de madeira de Igrejas e
+                            Santuários.</p>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div
+                    class="group relative overflow-hidden rounded-2xl cursor-pointer shadow-md hover:shadow-xl transition-all h-96">
+                    <div class="w-full h-full bg-cover bg-center group-hover:scale-110 transition-transform duration-500"
+                        style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuC4yWCXH3M7d580aPcWst_vikk1Wvjo8DbJUFBDYLr6lMm71DLACuNTbCqEJZNqW0KAbZ8MYyJqMl0_Ymc1Klma9vKs9VlGpAYvZbxbLegJdl5oqhNRQ9SyrJAbmvEN1wKWXHLmPvAg2knd0SSXsbEHrba_ZxZztIFxjIm4qylrPO4iMj0-RNCl1oMRnhI_hGocUpAQBzbNTqjfc0pyGWicsZIvNuf1qE53leIWeR6ytVINdD2AW3MlslsGNClLmHkKGgmciB4q1oc');">
+                    </div>
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent flex flex-col justify-end p-8">
+                        <h4 class="text-2xl font-bold text-white mb-2">Artigos Religiosos</h4>
+                        <p class="text-gray-200">Linha diversa para Santuários, Livrarias e Devoção pessoal.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-16 text-center">
+                <a href="vitrine.html"
+                    class="inline-flex items-center gap-2 px-8 py-4 bg-primary text-white font-bold rounded-full hover:bg-primary-dark transition-all shadow-[0_0_20px_rgba(141,78,24,0.3)] hover:shadow-primary/40 hover:-translate-y-1">
+                    <span class="material-symbols-outlined">storefront</span>
+                    Acessar Vitrine Completa
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contato -->
+    <section class="relative bg-background-dark border-t border-[#3E322C]" id="contato">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 py-20">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                <!-- Informações de Contato -->
+                <div>
+                    <h2 class="text-3xl font-display font-bold text-white mb-8">Entre em Contato</h2>
+                    <p class="text-gray-400 mb-10 text-lg">Estamos à disposição. Entre em contato pelos canais abaixo ou
+                        nos faça uma visita.</p>
+                    <div class="space-y-6">
+                        <div class="flex items-start gap-4">
+                            <div
+                                class="size-10 rounded-full bg-surface-dark border border-[#3E322C] flex items-center justify-center shrink-0 text-primary">
+                                <span class="material-symbols-outlined">location_on</span>
+                            </div>
+                            <div>
+                                <h4 class="text-white font-medium mb-1">Endereço</h4>
+                                <p class="text-gray-400 text-sm">Av. Anjo da Guarda, 609 - Bairro: Santos
+                                    Anjos<br />Faxinal do Soturno - RS<br>CEP: 97220-000</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <div
+                                class="size-10 rounded-full bg-surface-dark border border-[#3E322C] flex items-center justify-center shrink-0 text-primary">
+                                <span class="material-symbols-outlined">call</span>
+                            </div>
+                            <div>
+                                <h4 class="text-white font-medium mb-1">Telefone / WhatsApp</h4>
+                                <p class="text-gray-400 text-sm">(55) 99171-9191</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <div
+                                class="size-10 rounded-full bg-surface-dark border border-[#3E322C] flex items-center justify-center shrink-0 text-primary">
+                                <span class="material-symbols-outlined">mail</span>
+                            </div>
+                            <div>
+                                <h4 class="text-white font-medium mb-1">Email</h4>
+                                <p class="text-gray-400 text-sm">elsonmta@gmail.com</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <div
+                                class="size-10 rounded-full bg-surface-dark border border-[#3E322C] flex items-center justify-center shrink-0 text-primary">
+                                <span class="material-symbols-outlined">schedule</span>
+                            </div>
+                            <div>
+                                <h4 class="text-white font-medium mb-1">Horário de Funcionamento</h4>
+                                <p class="text-gray-400 text-sm">Seg - Sex: 7:30 as 11:50 - 13:00 as 17:30</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mt-8">
+                        <h4 class="text-white font-medium mb-4">Redes Sociais</h4>
+                        <div class="flex gap-4">
+                            <a href="https://www.facebook.com/elsonmta.com.br/" target="_blank"
+                                class="size-10 rounded-full bg-surface-dark border border-[#3E322C] flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-all">
+                                <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24">
+                                    <path
+                                        d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036c-2.148 0-2.971.956-2.971 3.594v.803h4.253l-.534 3.667h-3.72v7.98h-4.844Z">
+                                    </path>
+                                </svg>
+                            </a>
+                            <a href="https://www.instagram.com/elsonmta/" target="_blank"
+                                class="size-10 rounded-full bg-surface-dark border border-[#3E322C] flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-all">
+                                <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24">
+                                    <path
+                                        d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069ZM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0Zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324ZM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8Zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881Z">
+                                    </path>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Mapa na metade direita -->
+                <div>
+                    <h4 class="text-white font-medium mb-4 text-xl">Nossa Localização</h4>
+                    <div
+                        class="w-full h-[400px] bg-surface-dark rounded-2xl overflow-hidden border border-[#3E322C] shadow-2xl">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m16!1m12!1m3!1d3270.208326700413!2d-53.48628731056357!3d-29.584908928548675!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!2m1!1sAv.%20Anjo%20da%20Guarda%2C%20609%20-%20Bairro%3A%20Santos%20Anjos%20Faxinal%20do%20Soturno%20-%20RS%20CEP%3A%2097220-000!5e0!3m2!1spt-BR!2sbr!4v1765979711716!5m2!1spt-BR!2sbr"
+                            width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer MonteSite -->
+        <div class="border-t border-[#3E322C] bg-[#191512] pt-8 pb-0">
+            <div id="montesite-footer-badge"></div>
+            <script src="https://vaabpicspdbolvutnscp.supabase.co/functions/v1/get-footer-iframe"></script>
+        </div>
+    </section>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/55991719191" target="_blank" aria-label="Fale conosco no WhatsApp"
+        class="fixed bottom-6 right-6 z-50 bg-[#25D366] hover:bg-[#128C7E] text-white p-4 rounded-full shadow-lg shadow-green-500/30 transition-transform hover:scale-110 flex items-center justify-center">
+        <svg class="w-8 h-8 fill-current" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path
+                d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.095 3.2 5.076 4.487 2.082.899 2.503.719 2.949.676.446-.043 1.434-.586 1.637-1.151.202-.566.202-1.052.141-1.152z">
+            </path>
+        </svg>
+    </a>
+
+    <script>
+        const menuToggle = document.querySelector('.menu-toggle');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const nav = document.getElementById('main-nav');
+        let lastScrollY = window.scrollY;
+
+        menuToggle.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+            mobileMenu.classList.toggle('flex');
+        });
+
+        // Close menu/smooth scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                mobileMenu.classList.add('hidden');
+                mobileMenu.classList.remove('flex');
+
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Sticky Header - Appear after first scroll and stay visible
+        window.addEventListener('scroll', () => {
+            const currentScrollY = window.scrollY;
+
+            if (currentScrollY <= 0) {
+                // At absolute top: Hide header
+                nav.classList.add('-translate-y-full');
+            } else {
+                // After first scroll: Show header and keep it visible
+                nav.classList.remove('-translate-y-full');
+            }
+        });
+    </script>
+</body>
+
+</html>

@@ -14,7 +14,7 @@
     <meta property="og:type" content="website">
 
     <!-- Favicon -->
-    <link rel="icon" type="image/jpeg" href="logo.png">
+    <link rel="icon" type="image/jpeg" href="images/logo.png">
 
     <link href="https://fonts.googleapis.com" rel="preconnect" />
     <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
@@ -59,43 +59,57 @@
             padding: 0 !important;
         }
 
-        /* Iframe calculation fallback/enforcement */
+        /* Iframe calculation - Full height minus header */
         .vitrine-iframe {
-            height: calc(100vh - 143px) !important;
-            top: 80px !important;
-            bottom: 63px !important;
+            height: calc(100vh - 96px) !important;
+            /* 96px header */
+            top: 96px !important;
+            bottom: 0 !important;
+            padding-bottom: 0 !important;
+        }
+
+        /* Mobile adjustment to ensure bottom buttons are visible */
+        @media (max-width: 768px) {
+            .vitrine-iframe {
+                /* Use dynamic viewport height (dvh) for better mobile support */
+                height: calc(100dvh - 96px) !important;
+                /* Add significant bottom padding to lift content above mobile bars */
+                padding-bottom: 80px !important;
+            }
         }
     </style>
 </head>
 
 <body class="font-body bg-background-light text-[#1F1A17] antialiased">
-    <!-- 1. HEADER (80px) -->
+    <!-- 1. HEADER (96px) -->
     <nav
-        class="fixed top-0 left-0 right-0 z-10 h-20 w-full bg-[#934c1e]/95 backdrop-blur-md border-b border-[#3E322C] flex items-center">
+        class="fixed top-0 left-0 right-0 z-50 h-24 w-full bg-[#E6CCB2]/95 backdrop-blur-md border-b border-[#DDB892] flex items-center">
         <div class="w-full max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between">
             <div class="flex items-center gap-3">
                 <a href="index.html">
-                    <img src="logo.png" alt="Arte Sacra Logo" class="h-14 w-auto rounded-md">
+                    <img src="images/logo.png" alt="Arte Sacra Logo" class="h-16 w-auto rounded-md">
                 </a>
             </div>
             <div class="hidden md:flex items-center gap-8">
-                <a class="text-sm font-medium text-gray-300 hover:text-accent transition-colors"
+                <a class="text-sm font-medium text-[#5e330e] hover:text-primary transition-colors"
                     href="index.html#inicio">Início</a>
-                <a class="text-sm font-medium text-gray-300 hover:text-accent transition-colors"
+                <a class="text-sm font-medium text-[#5e330e] hover:text-primary transition-colors"
                     href="index.html#sobre">Sobre Nós</a>
-                <a class="text-sm font-medium text-gray-300 hover:text-accent transition-colors"
+                <a class="text-sm font-medium text-[#5e330e] hover:text-primary transition-colors"
                     href="index.html#produtos">Produtos e Serviços</a>
-                <a class="text-sm font-medium text-gray-300 hover:text-accent transition-colors"
+                <a class="text-sm font-medium text-[#5e330e] hover:text-primary transition-colors"
+                    href="altares.html">Altares e Portas</a>
+                <a class="text-sm font-medium text-primary hover:text-primary-dark transition-colors font-bold"
                     href="vitrine.html">Vitrine</a>
-                <a class="text-sm font-medium text-gray-300 hover:text-accent transition-colors"
+                <a class="text-sm font-medium text-[#5e330e] hover:text-primary transition-colors"
                     href="index.html#contato">Contato</a>
-                <a class="bg-primary hover:bg-primary-dark text-white px-6 py-2 rounded-full text-sm font-bold transition-all shadow-lg shadow-primary/20"
+                <a class="bg-primary hover:bg-primary-dark text-white px-6 py-2.5 rounded-full text-sm font-bold transition-all shadow-lg shadow-primary/20"
                     href="index.html#contato">
                     Fale Conosco
                 </a>
             </div>
             <!-- Mobile Menu Button (simplified for showcase) -->
-            <a href="index.html" class="md:hidden p-2 text-gray-300 hover:text-white">
+            <a href="index.html" class="md:hidden p-2 text-[#5e330e] hover:text-primary">
                 <span class="material-symbols-outlined">home</span>
             </a>
         </div>
@@ -103,14 +117,12 @@
 
     <!-- 2. IFRAME -->
     <!-- Replace 'src' with your actual showcase/shop URL -->
-    <iframe src="about:blank" class="fixed w-full border-none z-0 vitrine-iframe overflow-y-auto"
-        style="height: calc(100vh - 143px); top: 80px; bottom: 63px;" title="Vitrine de Produtos">
+    <iframe src="https://elsonmta.egestor.com.br/vitrine/"
+        class="fixed w-full border-none z-0 vitrine-iframe overflow-y-auto" style="top: 96px; bottom: 0; height: auto;"
+        title="Vitrine de Produtos">
     </iframe>
 
-    <!-- 3. BADGE INFERIOR (63px) -->
-    <div id="montesite-footer-badge" class="fixed bottom-0 w-full h-[63px] z-10 bg-[#191512] border-t border-[#3E322C]">
-        <script src="https://vaabpicspdbolvutnscp.supabase.co/functions/v1/get-footer-iframe"></script>
-    </div>
+
 
 </body>
 

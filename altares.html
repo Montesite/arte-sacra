@@ -1,0 +1,839 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Altares e Portas - ELSONMTA - Arte Sacra</title>
+    <meta name="description"
+        content="Confira nossos trabalhos em Altares e Portas. Obras realizadas com tradição e qualidade.">
+
+    <!-- Open Graph Tags -->
+    <meta property="og:title" content="Altares e Portas - ELSONMTA - Arte Sacra">
+    <meta property="og:description" content="Confira nossos trabalhos em Altares e Portas.">
+    <meta property="og:image" content="https://www.elsonmtaartesacra.com.br/logo.jpg">
+    <meta property="og:type" content="website">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/jpeg" href="images/logo.png">
+
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Spline+Sans:wght@300;400;500;600;700&amp;family=Noto+Sans:wght@400;500;700&amp;family=Playfair+Display:ital,wght@0,400;0,700;1,400&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#8D4E18",
+                        "primary-dark": "#5e330e",
+                        "background-light": "#ffffff",
+                        "background-dark": "#1F1A17", "surface-dark": "#2C2520",
+                        "surface-light": "#F9F6F4", "border-dark": "#3E322C",
+                        "border-light": "#E5E7EB",
+                        "accent": "#D4AF37"
+                    },
+                    fontFamily: {
+                        "display": ["Playfair Display", "serif"],
+                        "body": ["Noto Sans", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    }
+                },
+            },
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .text-shadow {
+                text-shadow: 0 2px 4px rgba(0,0,0,0.5);
+            }
+        }
+    </style>
+</head>
+
+<body class="font-body bg-background-light text-[#1F1A17] antialiased">
+    <!-- Header -->
+    <nav class="fixed top-0 left-0 right-0 z-50 bg-[#E6CCB2]/95 backdrop-blur-md border-b border-[#DDB892]"
+        id="main-nav">
+        <div class="max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-24">
+                <div class="flex items-center gap-3">
+                    <a href="index.html">
+                        <img src="images/logo.png" alt="Arte Sacra Logo" class="h-16 w-auto rounded-md">
+                    </a>
+                </div>
+                <div class="hidden md:flex items-center gap-8">
+                    <a class="text-sm font-medium text-[#5e330e] hover:text-primary transition-colors"
+                        href="index.html#inicio">Início</a>
+                    <a class="text-sm font-medium text-[#5e330e] hover:text-primary transition-colors"
+                        href="index.html#sobre">Sobre Nós</a>
+                    <a class="text-sm font-medium text-[#5e330e] hover:text-primary transition-colors"
+                        href="index.html#produtos">Produtos e Serviços</a>
+                    <a class="text-sm font-medium text-primary hover:text-primary-dark transition-colors font-bold"
+                        href="altares.html">Altares e Portas</a>
+                    <a class="text-sm font-medium text-[#5e330e] hover:text-primary transition-colors"
+                        href="vitrine.html">Vitrine</a>
+                    <a class="text-sm font-medium text-[#5e330e] hover:text-primary transition-colors"
+                        href="index.html#contato">Contato</a>
+                    <a class="bg-primary hover:bg-primary-dark text-white px-6 py-2.5 rounded-full text-sm font-bold transition-all shadow-lg shadow-primary/20"
+                        href="index.html#contato">
+                        Fale Conosco
+                    </a>
+                </div>
+                <!-- Mobile Menu Button -->
+                <button class="md:hidden p-2 text-[#5e330e] hover:text-primary menu-toggle">
+                    <span class="material-symbols-outlined">menu</span>
+                </button>
+            </div>
+
+            <!-- Mobile Menu -->
+            <div class="hidden md:hidden absolute top-24 left-0 w-full bg-[#E6CCB2] border-b border-[#DDB892] p-4 flex-col gap-4 text-center"
+                id="mobile-menu">
+                <a class="text-sm font-medium text-[#5e330e] hover:text-primary transition-colors block py-2"
+                    href="index.html#inicio">Início</a>
+                <a class="text-sm font-medium text-[#5e330e] hover:text-primary transition-colors block py-2"
+                    href="index.html#sobre">Sobre Nós</a>
+                <a class="text-sm font-medium text-[#5e330e] hover:text-primary transition-colors block py-2"
+                    href="index.html#produtos">Produtos</a>
+                <a class="text-sm font-medium text-[#5e330e] hover:text-primary transition-colors block py-2"
+                    href="altares.html">Altares e Portas</a>
+                <a class="text-sm font-medium text-[#5e330e] hover:text-primary transition-colors block py-2"
+                    href="vitrine.html">Vitrine</a>
+                <a class="text-sm font-medium text-[#5e330e] hover:text-primary transition-colors block py-2"
+                    href="index.html#contato">Contato</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Content -->
+    <main class="pt-32 pb-20 container mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-4xl mx-auto mb-16">
+            <h1 class="font-display text-4xl md:text-5xl font-bold text-[#1F1A17] mb-6">Nossas Obras de Arte</h1>
+            <p class="text-lg text-gray-600">Altares, Portas e Restaurações realizadas com dedicação e fé.</p>
+        </div>
+
+        <div class="space-y-24">
+            <!-- 1. Altar Rainha dos Apóstolos Seminário Vale Vêneto -->
+            <section>
+                <h2 class="text-2xl font-bold text-primary mb-8 border-b border-primary/20 pb-4">Altar Rainha dos
+                    Apóstolos Seminário Vale Vêneto</h2>
+                <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+                    <img src="Altares e portas/Altar Rainha dos Apóstolos Seminário Vale Vêneto/Cliente_1_10_Projeto Altar.jpg"
+                        class="w-full h-64 object-cover rounded-xl shadow-lg hover:scale-105 transition-transform cursor-pointer"
+                        alt="Projeto Altar" loading="lazy" onclick="openLightbox(this.src)">
+                    <img src="Altares e portas/Altar Rainha dos Apóstolos Seminário Vale Vêneto/Cliente_1_1_Altar Fabricado 2.jpg"
+                        class="w-full h-64 object-cover rounded-xl shadow-lg hover:scale-105 transition-transform cursor-pointer"
+                        alt="Altar Fabricado" loading="lazy" onclick="openLightbox(this.src)">
+                    <img src="Altares e portas/Altar Rainha dos Apóstolos Seminário Vale Vêneto/Cliente_1_2_Altar Fabricado 3.jpg"
+                        class="w-full h-64 object-cover rounded-xl shadow-lg hover:scale-105 transition-transform cursor-pointer"
+                        alt="Altar Fabricado" loading="lazy" onclick="openLightbox(this.src)">
+                    <img src="Altares e portas/Altar Rainha dos Apóstolos Seminário Vale Vêneto/Cliente_1_3_Altar Fabricado 4.jpg"
+                        class="w-full h-64 object-cover rounded-xl shadow-lg hover:scale-105 transition-transform cursor-pointer"
+                        alt="Altar Fabricado" loading="lazy" onclick="openLightbox(this.src)">
+                    <img src="Altares e portas/Altar Rainha dos Apóstolos Seminário Vale Vêneto/Cliente_1_4_Altar Fabricado 6.jpg"
+                        class="w-full h-64 object-cover rounded-xl shadow-lg hover:scale-105 transition-transform cursor-pointer"
+                        alt="Altar Fabricado" loading="lazy" onclick="openLightbox(this.src)">
+                    <img src="Altares e portas/Altar Rainha dos Apóstolos Seminário Vale Vêneto/Cliente_1_5_Altar Fabricado 5.jpg"
+                        class="w-full h-64 object-cover rounded-xl shadow-lg hover:scale-105 transition-transform cursor-pointer"
+                        alt="Altar Fabricado" loading="lazy" onclick="openLightbox(this.src)">
+                    <img src="Altares e portas/Altar Rainha dos Apóstolos Seminário Vale Vêneto/Cliente_1_6_Altar Fabricado Escultura 2.jpg"
+                        class="w-full h-64 object-cover rounded-xl shadow-lg hover:scale-105 transition-transform cursor-pointer"
+                        alt="Escultura" loading="lazy" onclick="openLightbox(this.src)">
+                    <img src="Altares e portas/Altar Rainha dos Apóstolos Seminário Vale Vêneto/Cliente_1_7_Altar Fabricado Escultura 3.jpg"
+                        class="w-full h-64 object-cover rounded-xl shadow-lg hover:scale-105 transition-transform cursor-pointer"
+                        alt="Escultura" loading="lazy" onclick="openLightbox(this.src)">
+                    <img src="Altares e portas/Altar Rainha dos Apóstolos Seminário Vale Vêneto/Cliente_1_8_Altar Fabricado Escultura.jpg"
+                        class="w-full h-64 object-cover rounded-xl shadow-lg hover:scale-105 transition-transform cursor-pointer"
+                        alt="Escultura" loading="lazy" onclick="openLightbox(this.src)">
+                    <img src="Altares e portas/Altar Rainha dos Apóstolos Seminário Vale Vêneto/Cliente_1_9_Altar Fabricado.jpg"
+                        class="w-full h-64 object-cover rounded-xl shadow-lg hover:scale-105 transition-transform cursor-pointer"
+                        alt="Altar Fabricado" loading="lazy" onclick="openLightbox(this.src)">
+                    <div class="col-span-1 sm:col-span-2 md:col-span-2">
+                        <video controls muted loop
+                            class="w-full aspect-video object-contain bg-black rounded-xl shadow-lg">
+                            <source
+                                src="Altares e portas/Altar Rainha dos Apóstolos Seminário Vale Vêneto/Cliente_1_11_Video Altar Fabricado.mp4"
+                                type="video/mp4">
+                            Seu navegador não suporta vídeos.
+                        </video>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 2. Fabricação Altar Centro Mariano-Santa Maria -->
+            <section>
+                <h2 class="text-2xl font-bold text-primary mb-8 border-b border-primary/20 pb-4">Fabricação Altar Centro
+                    Mariano-Santa Maria</h2>
+                <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+                    <img src="Altares e portas/Fabricação Altar Centro Mariano-Santa Maria/Cliente_1_12_Altar Fabricado.jpg"
+                        class="w-full h-64 object-cover rounded-xl shadow-lg hover:scale-105 transition-transform cursor-pointer"
+                        alt="Altar Fabricado" loading="lazy" onclick="openLightbox(this.src)">
+                </div>
+            </section>
+
+            <!-- 3. Fabricação Altar Ribeirão -->
+            <section>
+                <h2 class="text-2xl font-bold text-primary mb-8 border-b border-primary/20 pb-4">Fabricação Altar
+                    Ribeirão</h2>
+                <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+                    <img src="Altares e portas/Fabricação Altar Ribeirão/Cliente_1_13_Esculturas Rplicas Altar.jpg"
+                        class="w-full h-64 object-cover rounded-xl shadow-lg hover:scale-105 transition-transform cursor-pointer"
+                        alt="Réplicas Altar" loading="lazy" onclick="openLightbox(this.src)">
+                    <img src="Altares e portas/Fabricação Altar Ribeirão/Cliente_1_14_Fabricao Altar 2.jpg"
+                        class="w-full h-64 object-cover rounded-xl shadow-lg hover:scale-105 transition-transform cursor-pointer"
+                        alt="Fabricação Altar" loading="lazy" onclick="openLightbox(this.src)">
+                    <img src="Altares e portas/Fabricação Altar Ribeirão/Cliente_1_15_Fabricao Altar.jpg"
+                        class="w-full h-64 object-cover rounded-xl shadow-lg hover:scale-105 transition-transform cursor-pointer"
+                        alt="Fabricação Altar" loading="lazy" onclick="openLightbox(this.src)">
+                </div>
+            </section>
+
+            <!-- 4. Igreja Matriz São Roque-Faxinal do Soturno -->
+            <section>
+                <h2 class="text-2xl font-bold text-primary mb-8 border-b border-primary/20 pb-4">Igreja Matriz São Roque
+                    - Faxinal do Soturno</h2>
+                <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+                    <img src="Altares e portas/Igreja Matriz São Roque-Faxinal do Soturno/Cliente_1_16_Portas antes da restaurao.jpg"
+                        class="w-full h-64 object-cover rounded-xl shadow-lg hover:scale-105 transition-transform cursor-pointer"
+                        alt="Antes da Restauração" loading="lazy" onclick="openLightbox(this.src)">
+                    <img src="Altares e portas/Igreja Matriz São Roque-Faxinal do Soturno/Cliente_1_17_Portas durante a restaurao.jpg"
+                        class="w-full h-64 object-cover rounded-xl shadow-lg hover:scale-105 transition-transform cursor-pointer"
+                        alt="Durante a Restauração" loading="lazy" onclick="openLightbox(this.src)">
+                    <img src="Altares e portas/Igreja Matriz São Roque-Faxinal do Soturno/Cliente_1_18_Portas durante a restaurao2.jpg"
+                        class="w-full h-64 object-cover rounded-xl shadow-lg hover:scale-105 transition-transform cursor-pointer"
+                        alt="Durante a Restauração" loading="lazy" onclick="openLightbox(this.src)">
+                    <img src="Altares e portas/Igreja Matriz São Roque-Faxinal do Soturno/Cliente_1_19_Portas restaurada e no restaur.jpg"
+                        class="w-full h-64 object-cover rounded-xl shadow-lg hover:scale-105 transition-transform cursor-pointer"
+                        alt="Comparativo" loading="lazy" onclick="openLightbox(this.src)">
+                    <img src="Altares e portas/Igreja Matriz São Roque-Faxinal do Soturno/Cliente_1_20_Portas Restauradas 1.jpg"
+                        class="w-full h-64 object-cover rounded-xl shadow-lg hover:scale-105 transition-transform cursor-pointer"
+                        alt="Restaurada" loading="lazy" onclick="openLightbox(this.src)">
+                    <img src="Altares e portas/Igreja Matriz São Roque-Faxinal do Soturno/Cliente_1_21_Portas Restauradas 2.jpg"
+                        class="w-full h-64 object-cover rounded-xl shadow-lg hover:scale-105 transition-transform cursor-pointer"
+                        alt="Restaurada" loading="lazy" onclick="openLightbox(this.src)">
+                    <img src="Altares e portas/Igreja Matriz São Roque-Faxinal do Soturno/Cliente_1_22_Portas Restauradas 3.jpg"
+                        class="w-full h-64 object-cover rounded-xl shadow-lg hover:scale-105 transition-transform cursor-pointer"
+                        alt="Restaurada" loading="lazy" onclick="openLightbox(this.src)">
+                    <img src="Altares e portas/Igreja Matriz São Roque-Faxinal do Soturno/Cliente_1_23_Portas Restauradas 4.jpg"
+                        class="w-full h-64 object-cover rounded-xl shadow-lg hover:scale-105 transition-transform cursor-pointer"
+                        alt="Restaurada" loading="lazy" onclick="openLightbox(this.src)">
+                    <img src="Altares e portas/Igreja Matriz São Roque-Faxinal do Soturno/Cliente_1_24_Portas Restauradas 5.jpg"
+                        class="w-full h-64 object-cover rounded-xl shadow-lg hover:scale-105 transition-transform cursor-pointer"
+                        alt="Restaurada" loading="lazy" onclick="openLightbox(this.src)">
+                    <img src="Altares e portas/Igreja Matriz São Roque-Faxinal do Soturno/Cliente_1_25_Portas Restauradas 6.jpg"
+                        class="w-full h-64 object-cover rounded-xl shadow-lg hover:scale-105 transition-transform cursor-pointer"
+                        alt="Restaurada" loading="lazy" onclick="openLightbox(this.src)">
+                    <div class="col-span-1 sm:col-span-2 md:col-span-2">
+                        <video controls muted loop
+                            class="w-full aspect-video object-contain bg-black rounded-xl shadow-lg">
+                            <source
+                                src="Altares e portas/Igreja Matriz São Roque-Faxinal do Soturno/Cliente_1_26_Video Portas em restaurao.mp4"
+                                type="video/mp4">
+                            Seu navegador não suporta vídeos.
+                        </video>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 5. Restauração Altar Três Vendas -->
+            <section>
+                <h2 class="text-2xl font-bold text-primary mb-8 border-b border-primary/20 pb-4">Restauração Altar Três
+                    Vendas</h2>
+                <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+                    <img src="Altares e portas/Restauração Altar Três Vendas/Cliente_1_27_Altar em restaurao 1.jpg"
+                        class="w-full h-64 object-cover rounded-xl shadow-lg hover:scale-105 transition-transform cursor-pointer"
+                        alt="Em Restauração" loading="lazy" onclick="openLightbox(this.src)">
+                    <img src="Altares e portas/Restauração Altar Três Vendas/Cliente_1_28_Altar em restaurao 2.jpg"
+                        class="w-full h-64 object-cover rounded-xl shadow-lg hover:scale-105 transition-transform cursor-pointer"
+                        alt="Em Restauração" loading="lazy" onclick="openLightbox(this.src)">
+                    <img src="Altares e portas/Restauração Altar Três Vendas/Cliente_1_29_Altar em restaurao 3.jpg"
+                        class="w-full h-64 object-cover rounded-xl shadow-lg hover:scale-105 transition-transform cursor-pointer"
+                        alt="Em Restauração" loading="lazy" onclick="openLightbox(this.src)">
+                    <img src="Altares e portas/Restauração Altar Três Vendas/Cliente_1_30_Altar em restaurao 4.jpg"
+                        class="w-full h-64 object-cover rounded-xl shadow-lg hover:scale-105 transition-transform cursor-pointer"
+                        alt="Em Restauração" loading="lazy" onclick="openLightbox(this.src)">
+                    <img src="Altares e portas/Restauração Altar Três Vendas/Cliente_1_31_Altar Restaurado.jpg"
+                        class="w-full h-64 object-cover rounded-xl shadow-lg hover:scale-105 transition-transform cursor-pointer"
+                        alt="Altar Restaurado" loading="lazy" onclick="openLightbox(this.src)">
+                </div>
+            </section>
+
+            <!-- 6. Restauração Capela Nossa Senhora Aparecida- Santuário -->
+            <section>
+                <h2 class="text-2xl font-bold text-primary mb-8 border-b border-primary/20 pb-4">Restauração Capela
+                    Nossa Senhora Aparecida - Santuário</h2>
+                <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+                    <img src="Altares e portas/Restauração Capela Nossa Senhora Aparecida- Santuário/Cliente_1_32_Altar Restaurado 1.jpg"
+                        class="w-full h-64 object-cover rounded-xl shadow-lg hover:scale-105 transition-transform cursor-pointer"
+                        alt="Altar Restaurado" loading="lazy" onclick="openLightbox(this.src)">
+                    <img src="Altares e portas/Restauração Capela Nossa Senhora Aparecida- Santuário/Cliente_1_33_Altar Restaurado 2.jpg"
+                        class="w-full h-64 object-cover rounded-xl shadow-lg hover:scale-105 transition-transform cursor-pointer"
+                        alt="Altar Restaurado" loading="lazy" onclick="openLightbox(this.src)">
+                    <img src="Altares e portas/Restauração Capela Nossa Senhora Aparecida- Santuário/Cliente_1_34_Altar Restaurado 3.jpg"
+                        class="w-full h-64 object-cover rounded-xl shadow-lg hover:scale-105 transition-transform cursor-pointer"
+                        alt="Altar Restaurado" loading="lazy" onclick="openLightbox(this.src)">
+                    <img src="Altares e portas/Restauração Capela Nossa Senhora Aparecida- Santuário/altar_antes_restauracao_7.1.jpg"
+                        class="w-full h-64 object-cover rounded-xl shadow-lg hover:scale-105 transition-transform cursor-pointer"
+                        alt="Altar Antes da Restauração" loading="lazy" onclick="openLightbox(this.src)">
+                    <img src="Altares e portas/Restauração Capela Nossa Senhora Aparecida- Santuário/altar_antes_da_restauracao_7.2.jpg"
+                        class="w-full h-64 object-cover rounded-xl shadow-lg hover:scale-105 transition-transform cursor-pointer"
+                        alt="Altar Antes da Restauração" loading="lazy" onclick="openLightbox(this.src)">
+                    <img src="Altares e portas/Restauração Capela Nossa Senhora Aparecida- Santuário/ambao_antes_da_restaruracao_7.3.jpg"
+                        class="w-full h-64 object-cover rounded-xl shadow-lg hover:scale-105 transition-transform cursor-pointer"
+                        alt="Ambão Antes da Restauração" loading="lazy" onclick="openLightbox(this.src)">
+                    <img src="Altares e portas/Restauração Capela Nossa Senhora Aparecida- Santuário/santuario_paroquial_-_portas_7.4.jpg"
+                        class="w-full h-64 object-cover rounded-xl shadow-lg hover:scale-105 transition-transform cursor-pointer"
+                        alt="Portas Santuário" loading="lazy" onclick="openLightbox(this.src)">
+                    <img src="Altares e portas/Restauração Capela Nossa Senhora Aparecida- Santuário/santuario_paroquial_portas_7.5.jpg"
+                        class="w-full h-64 object-cover rounded-xl shadow-lg hover:scale-105 transition-transform cursor-pointer"
+                        alt="Portas Santuário" loading="lazy" onclick="openLightbox(this.src)">
+                    <img src="Altares e portas/Restauração Capela Nossa Senhora Aparecida- Santuário/santuario_paroquial_-_portas_restauradas_7.6.jpeg"
+                        class="w-full h-64 object-cover rounded-xl shadow-lg hover:scale-105 transition-transform cursor-pointer"
+                        alt="Portas Restauradas" loading="lazy" onclick="openLightbox(this.src)">
+                    <div class="col-span-1 sm:col-span-2 md:col-span-2">
+                        <video controls muted loop
+                            class="w-full aspect-video object-contain bg-black rounded-xl shadow-lg">
+                            <source
+                                src="Altares e portas/Restauração Capela Nossa Senhora Aparecida- Santuário/Cliente_1_35_Video Altar.mp4"
+                                type="video/mp4">
+                            Seu navegador não suporta vídeos.
+                        </video>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 7. Restauração e Fabricação Altar da Palma -->
+            <section>
+                <h2 class="text-2xl font-bold text-primary mb-8 border-b border-primary/20 pb-4">Restauração e
+                    Fabricação Altar da Palma</h2>
+                <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+                    <img src="Altares e portas/Restauração e Fabricação Altar da Palma/Cliente_1_36_Altar antes da restaurao-min.jpg"
+                        class="w-full h-64 object-cover rounded-xl shadow-lg hover:scale-105 transition-transform cursor-pointer"
+                        alt="Antes da Restauração" loading="lazy" onclick="openLightbox(this.src)">
+                    <img src="Altares e portas/Restauração e Fabricação Altar da Palma/Cliente_1_37_Altar Restaurado 1-min.jpg"
+                        class="w-full h-64 object-cover rounded-xl shadow-lg hover:scale-105 transition-transform cursor-pointer"
+                        alt="Restaurado" loading="lazy" onclick="openLightbox(this.src)">
+                    <img src="Altares e portas/Restauração e Fabricação Altar da Palma/Cliente_1_38_Altar Restaurado 2-min.jpg"
+                        class="w-full h-64 object-cover rounded-xl shadow-lg hover:scale-105 transition-transform cursor-pointer"
+                        alt="Restaurado" loading="lazy" onclick="openLightbox(this.src)">
+                    <img src="Altares e portas/Restauração e Fabricação Altar da Palma/Cliente_1_39_Altar Restaurado 3-min.jpg"
+                        class="w-full h-64 object-cover rounded-xl shadow-lg hover:scale-105 transition-transform cursor-pointer"
+                        alt="Restaurado" loading="lazy" onclick="openLightbox(this.src)">
+                    <img src="Altares e portas/Restauração e Fabricação Altar da Palma/Cliente_1_40_Altar Restaurado 4-min.jpg"
+                        class="w-full h-64 object-cover rounded-xl shadow-lg hover:scale-105 transition-transform cursor-pointer"
+                        alt="Restaurado" loading="lazy" onclick="openLightbox(this.src)">
+                    <img src="Altares e portas/Restauração e Fabricação Altar da Palma/Cliente_1_41_Altar Restaurado 5-min.jpg"
+                        class="w-full h-64 object-cover rounded-xl shadow-lg hover:scale-105 transition-transform cursor-pointer"
+                        alt="Restaurado" loading="lazy" onclick="openLightbox(this.src)">
+                    <img src="Altares e portas/Restauração e Fabricação Altar da Palma/Cliente_1_42_Altar Restaurado 6-min.jpg"
+                        class="w-full h-64 object-cover rounded-xl shadow-lg hover:scale-105 transition-transform cursor-pointer"
+                        alt="Restaurado" loading="lazy" onclick="openLightbox(this.src)">
+                    <div class="col-span-1 sm:col-span-2 md:col-span-2">
+                        <video controls muted loop
+                            class="w-full aspect-video object-contain bg-black rounded-xl shadow-lg">
+                            <source
+                                src="Altares e portas/Restauração e Fabricação Altar da Palma/Cliente_1_43_Video Altar Antes da restaurao.mp4"
+                                type="video/mp4">
+                            Seu navegador não suporta vídeos.
+                        </video>
+                    </div>
+                    <div class="col-span-1 sm:col-span-2 md:col-span-2">
+                        <video controls muted loop
+                            class="w-full aspect-video object-contain bg-black rounded-xl shadow-lg">
+                            <source
+                                src="Altares e portas/Restauração e Fabricação Altar da Palma/Cliente_1_44_Video Altar Restaurado.mp4"
+                                type="video/mp4">
+                            Seu navegador não suporta vídeos.
+                        </video>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 8. Restauração Portas Capela Santos Anjos da Guarda -->
+            <section>
+                <h2 class="text-2xl font-bold text-primary mb-8 border-b border-primary/20 pb-4">Restauração Portas
+                    Capela Santos Anjos da Guarda</h2>
+                <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+                    <img src="Altares e portas/Restauração Portas Capela Santos Anjos da Guarda/Cliente_1_45_Portas antes da restaurao 2-min.jpg"
+                        class="w-full h-64 object-cover rounded-xl shadow-lg hover:scale-105 transition-transform cursor-pointer"
+                        alt="Antes" loading="lazy" onclick="openLightbox(this.src)">
+                    <img src="Altares e portas/Restauração Portas Capela Santos Anjos da Guarda/Cliente_1_46_Portas antes da restaurao 3-min.jpg"
+                        class="w-full h-64 object-cover rounded-xl shadow-lg hover:scale-105 transition-transform cursor-pointer"
+                        alt="Antes" loading="lazy" onclick="openLightbox(this.src)">
+                    <img src="Altares e portas/Restauração Portas Capela Santos Anjos da Guarda/Cliente_1_47_Portas antes da restaurao 4-min.jpg"
+                        class="w-full h-64 object-cover rounded-xl shadow-lg hover:scale-105 transition-transform cursor-pointer"
+                        alt="Antes" loading="lazy" onclick="openLightbox(this.src)">
+                    <img src="Altares e portas/Restauração Portas Capela Santos Anjos da Guarda/Cliente_1_48_Portas antes da restaurao-min.jpg"
+                        class="w-full h-64 object-cover rounded-xl shadow-lg hover:scale-105 transition-transform cursor-pointer"
+                        alt="Antes" loading="lazy" onclick="openLightbox(this.src)">
+                    <img src="Altares e portas/Restauração Portas Capela Santos Anjos da Guarda/Cliente_1_49_Portas em Restaurao 2-min.jpg"
+                        class="w-full h-64 object-cover rounded-xl shadow-lg hover:scale-105 transition-transform cursor-pointer"
+                        alt="Durante" loading="lazy" onclick="openLightbox(this.src)">
+                    <img src="Altares e portas/Restauração Portas Capela Santos Anjos da Guarda/Cliente_1_50_Portas em Restaurao 3-min.jpg"
+                        class="w-full h-64 object-cover rounded-xl shadow-lg hover:scale-105 transition-transform cursor-pointer"
+                        alt="Durante" loading="lazy" onclick="openLightbox(this.src)">
+                    <img src="Altares e portas/Restauração Portas Capela Santos Anjos da Guarda/Cliente_1_51_Portas em Restaurao 4-min.jpg"
+                        class="w-full h-64 object-cover rounded-xl shadow-lg hover:scale-105 transition-transform cursor-pointer"
+                        alt="Durante" loading="lazy" onclick="openLightbox(this.src)">
+                    <img src="Altares e portas/Restauração Portas Capela Santos Anjos da Guarda/Cliente_1_52_Portas em Restaurao-min.jpg"
+                        class="w-full h-64 object-cover rounded-xl shadow-lg hover:scale-105 transition-transform cursor-pointer"
+                        alt="Durante" loading="lazy" onclick="openLightbox(this.src)">
+                </div>
+            </section>
+
+            <!-- 9. Santuário de Schoenstatt Santa Maria -->
+            <section>
+                <h2 class="text-2xl font-bold text-primary mb-8 border-b border-primary/20 pb-4">Santuário de
+                    Schoenstatt Santa Maria</h2>
+                <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+                    <img src="Altares e portas/Santuário de Schoenstatt Santa Maria/restauracao_santuario_2.1.jpg"
+                        class="w-full h-64 object-cover rounded-xl shadow-lg hover:scale-105 transition-transform cursor-pointer"
+                        alt="Santuário Santa Maria" loading="lazy" onclick="openLightbox(this.src)">
+                    <img src="Altares e portas/Santuário de Schoenstatt Santa Maria/restauracao_santuario_2.3.jpg"
+                        class="w-full h-64 object-cover rounded-xl shadow-lg hover:scale-105 transition-transform cursor-pointer"
+                        alt="Santuário Santa Maria" loading="lazy" onclick="openLightbox(this.src)">
+                    <img src="Altares e portas/Santuário de Schoenstatt Santa Maria/restauracao_santuario_2.4.jpg"
+                        class="w-full h-64 object-cover rounded-xl shadow-lg hover:scale-105 transition-transform cursor-pointer"
+                        alt="Santuário Santa Maria" loading="lazy" onclick="openLightbox(this.src)">
+                    <img src="Altares e portas/Santuário de Schoenstatt Santa Maria/restauracao_santuario_2.5.jpg"
+                        class="w-full h-64 object-cover rounded-xl shadow-lg hover:scale-105 transition-transform cursor-pointer"
+                        alt="Santuário Santa Maria" loading="lazy" onclick="openLightbox(this.src)">
+                    <img src="Altares e portas/Santuário de Schoenstatt Santa Maria/restauracao_santuario_2.6.jpg"
+                        class="w-full h-64 object-cover rounded-xl shadow-lg hover:scale-105 transition-transform cursor-pointer"
+                        alt="Santuário Santa Maria" loading="lazy" onclick="openLightbox(this.src)">
+                    <img src="Altares e portas/Santuário de Schoenstatt Santa Maria/restauracao_santuario_2.7.jpg"
+                        class="w-full h-64 object-cover rounded-xl shadow-lg hover:scale-105 transition-transform cursor-pointer"
+                        alt="Santuário Santa Maria" loading="lazy" onclick="openLightbox(this.src)">
+                    <div class="col-span-1 sm:col-span-2 md:col-span-2">
+                        <video controls muted loop
+                            class="w-full aspect-video object-contain bg-black rounded-xl shadow-lg">
+                            <source
+                                src="Altares e portas/Santuário de Schoenstatt Santa Maria/Restauração Santuário 2.9.mp4"
+                                type="video/mp4">
+                            Seu navegador não suporta vídeos.
+                        </video>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 10. Santuário de Schoenstatt Santa Cruz -->
+            <section>
+                <h2 class="text-2xl font-bold text-primary mb-8 border-b border-primary/20 pb-4">Santuário de
+                    Schoenstatt Santa Cruz</h2>
+                <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+                    <img src="Altares e portas/Santuário de Schoenstatt Santa Cruz/restauracao_pintura_e_montagem_altar_3.1.jpg"
+                        class="w-full h-64 object-cover rounded-xl shadow-lg hover:scale-105 transition-transform cursor-pointer"
+                        alt="Santuário Santa Cruz" loading="lazy" onclick="openLightbox(this.src)">
+                    <img src="Altares e portas/Santuário de Schoenstatt Santa Cruz/restauracao_pintura_e_montagem_altar_3.2.jpg"
+                        class="w-full h-64 object-cover rounded-xl shadow-lg hover:scale-105 transition-transform cursor-pointer"
+                        alt="Santuário Santa Cruz" loading="lazy" onclick="openLightbox(this.src)">
+                    <img src="Altares e portas/Santuário de Schoenstatt Santa Cruz/restauracao_pintura_e_montagem_altar_3.3.jpg"
+                        class="w-full h-64 object-cover rounded-xl shadow-lg hover:scale-105 transition-transform cursor-pointer"
+                        alt="Santuário Santa Cruz" loading="lazy" onclick="openLightbox(this.src)">
+                    <img src="Altares e portas/Santuário de Schoenstatt Santa Cruz/restauracao_pintura_e_montagem_altar_3.4.jpg"
+                        class="w-full h-64 object-cover rounded-xl shadow-lg hover:scale-105 transition-transform cursor-pointer"
+                        alt="Santuário Santa Cruz" loading="lazy" onclick="openLightbox(this.src)">
+                    <img src="Altares e portas/Santuário de Schoenstatt Santa Cruz/restauracao_pintura_e_montagem_altar_3.5.jpg"
+                        class="w-full h-64 object-cover rounded-xl shadow-lg hover:scale-105 transition-transform cursor-pointer"
+                        alt="Santuário Santa Cruz" loading="lazy" onclick="openLightbox(this.src)">
+                    <img src="Altares e portas/Santuário de Schoenstatt Santa Cruz/restauracao_pintura_e_montagem_altar_3.6.jpg"
+                        class="w-full h-64 object-cover rounded-xl shadow-lg hover:scale-105 transition-transform cursor-pointer"
+                        alt="Santuário Santa Cruz" loading="lazy" onclick="openLightbox(this.src)">
+                    <img src="Altares e portas/Santuário de Schoenstatt Santa Cruz/restauracao_pintura_e_montagem_altar_3.7.jpg"
+                        class="w-full h-64 object-cover rounded-xl shadow-lg hover:scale-105 transition-transform cursor-pointer"
+                        alt="Santuário Santa Cruz" loading="lazy" onclick="openLightbox(this.src)">
+                    <img src="Altares e portas/Santuário de Schoenstatt Santa Cruz/restauracao_pintura_e_montagem_altar_3.8.jpg"
+                        class="w-full h-64 object-cover rounded-xl shadow-lg hover:scale-105 transition-transform cursor-pointer"
+                        alt="Santuário Santa Cruz" loading="lazy" onclick="openLightbox(this.src)">
+                    <img src="Altares e portas/Santuário de Schoenstatt Santa Cruz/restauracao_pintura_e_montagem_altar_3.9.jpg"
+                        class="w-full h-64 object-cover rounded-xl shadow-lg hover:scale-105 transition-transform cursor-pointer"
+                        alt="Santuário Santa Cruz" loading="lazy" onclick="openLightbox(this.src)">
+                    <img src="Altares e portas/Santuário de Schoenstatt Santa Cruz/restauracao_pintura_e_montagem_altar_3.10.jpg"
+                        class="w-full h-64 object-cover rounded-xl shadow-lg hover:scale-105 transition-transform cursor-pointer"
+                        alt="Santuário Santa Cruz" loading="lazy" onclick="openLightbox(this.src)">
+                </div>
+            </section>
+
+            <!-- 11. Santuário de Schoenstatt Porto Alegre -->
+            <section>
+                <h2 class="text-2xl font-bold text-primary mb-8 border-b border-primary/20 pb-4">Santuário de
+                    Schoenstatt Porto Alegre</h2>
+                <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+                    <img src="Altares e portas/Santuário de Schoenstatt Porto Alegre/restauracao_pintura_e_montagem_4.1.jpg"
+                        class="w-full h-64 object-cover rounded-xl shadow-lg hover:scale-105 transition-transform cursor-pointer"
+                        alt="Santuário Porto Alegre" loading="lazy" onclick="openLightbox(this.src)">
+                    <img src="Altares e portas/Santuário de Schoenstatt Porto Alegre/restauracao_pintura_e_montagem_4.2.jpg"
+                        class="w-full h-64 object-cover rounded-xl shadow-lg hover:scale-105 transition-transform cursor-pointer"
+                        alt="Santuário Porto Alegre" loading="lazy" onclick="openLightbox(this.src)">
+                    <img src="Altares e portas/Santuário de Schoenstatt Porto Alegre/restauracao_pintura_e_montagem_4.3.jpg"
+                        class="w-full h-64 object-cover rounded-xl shadow-lg hover:scale-105 transition-transform cursor-pointer"
+                        alt="Santuário Porto Alegre" loading="lazy" onclick="openLightbox(this.src)">
+                    <img src="Altares e portas/Santuário de Schoenstatt Porto Alegre/restauracao_pintura_e_montagem_4.4.jpg"
+                        class="w-full h-64 object-cover rounded-xl shadow-lg hover:scale-105 transition-transform cursor-pointer"
+                        alt="Santuário Porto Alegre" loading="lazy" onclick="openLightbox(this.src)">
+                    <img src="Altares e portas/Santuário de Schoenstatt Porto Alegre/restauracao_pintura_e_montagem_4.5.jpg"
+                        class="w-full h-64 object-cover rounded-xl shadow-lg hover:scale-105 transition-transform cursor-pointer"
+                        alt="Santuário Porto Alegre" loading="lazy" onclick="openLightbox(this.src)">
+                    <img src="Altares e portas/Santuário de Schoenstatt Porto Alegre/restauracao_pintura_e_montagem_4.6.jpg"
+                        class="w-full h-64 object-cover rounded-xl shadow-lg hover:scale-105 transition-transform cursor-pointer"
+                        alt="Santuário Porto Alegre" loading="lazy" onclick="openLightbox(this.src)">
+                    <img src="Altares e portas/Santuário de Schoenstatt Porto Alegre/restauracao_pintura_e_montagem_4.7.jpg"
+                        class="w-full h-64 object-cover rounded-xl shadow-lg hover:scale-105 transition-transform cursor-pointer"
+                        alt="Santuário Porto Alegre" loading="lazy" onclick="openLightbox(this.src)">
+                    <img src="Altares e portas/Santuário de Schoenstatt Porto Alegre/restauracao_pintura_e_montagem_4.8.jpg"
+                        class="w-full h-64 object-cover rounded-xl shadow-lg hover:scale-105 transition-transform cursor-pointer"
+                        alt="Santuário Porto Alegre" loading="lazy" onclick="openLightbox(this.src)">
+                </div>
+            </section>
+
+            <!-- 12. Santuário de Schoenstatt Biguaçu - Santa Catarina -->
+            <section>
+                <h2 class="text-2xl font-bold text-primary mb-8 border-b border-primary/20 pb-4">Santuário de
+                    Schoenstatt Biguaçu - Santa Catarina</h2>
+                <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+                    <img src="Altares e portas/Santuário de Schoenstatt Biguaçu - Santa Catarina/restauracao_pintura_e_montagem_5.1.jpg"
+                        class="w-full h-64 object-cover rounded-xl shadow-lg hover:scale-105 transition-transform cursor-pointer"
+                        alt="Santuário Biguaçu" loading="lazy" onclick="openLightbox(this.src)">
+                    <img src="Altares e portas/Santuário de Schoenstatt Biguaçu - Santa Catarina/restauracao_pintura_e_montagem_5.2.jpg"
+                        class="w-full h-64 object-cover rounded-xl shadow-lg hover:scale-105 transition-transform cursor-pointer"
+                        alt="Santuário Biguaçu" loading="lazy" onclick="openLightbox(this.src)">
+                    <img src="Altares e portas/Santuário de Schoenstatt Biguaçu - Santa Catarina/restauracao_pintura_e_montagem_5.3.jpg"
+                        class="w-full h-64 object-cover rounded-xl shadow-lg hover:scale-105 transition-transform cursor-pointer"
+                        alt="Santuário Biguaçu" loading="lazy" onclick="openLightbox(this.src)">
+                    <img src="Altares e portas/Santuário de Schoenstatt Biguaçu - Santa Catarina/restauracao_pintura_e_montagem_5.4.jpg"
+                        class="w-full h-64 object-cover rounded-xl shadow-lg hover:scale-105 transition-transform cursor-pointer"
+                        alt="Santuário Biguaçu" loading="lazy" onclick="openLightbox(this.src)">
+                    <img src="Altares e portas/Santuário de Schoenstatt Biguaçu - Santa Catarina/restauracao_pintura_e_montagem_5.5.jpg"
+                        class="w-full h-64 object-cover rounded-xl shadow-lg hover:scale-105 transition-transform cursor-pointer"
+                        alt="Santuário Biguaçu" loading="lazy" onclick="openLightbox(this.src)">
+                    <img src="Altares e portas/Santuário de Schoenstatt Biguaçu - Santa Catarina/restauracao_pintura_e_montagem_5.7.jpg"
+                        class="w-full h-64 object-cover rounded-xl shadow-lg hover:scale-105 transition-transform cursor-pointer"
+                        alt="Santuário Biguaçu" loading="lazy" onclick="openLightbox(this.src)">
+                    <img src="foto2.jpeg"
+                        class="w-full h-64 object-cover rounded-xl shadow-lg hover:scale-105 transition-transform cursor-pointer"
+                        alt="Santuário Biguaçu" loading="lazy" onclick="openLightbox(this.src)">
+                </div>
+            </section>
+
+            <!-- 13. Altares Paroquiais Mãe e Rainha de Schoenstatt -->
+            <section>
+                <h2 class="text-2xl font-bold text-primary mb-8 border-b border-primary/20 pb-4">Altares Paroquiais Mãe
+                    e Rainha de Schoenstatt</h2>
+                <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+                    <img src="Altares e portas/Altares Paroquiais Mãe e Rainha de Schoenstatt/altar_paroquial_fabricado_imbuia_cefasol_6.jpg"
+                        class="w-full h-64 object-cover rounded-xl shadow-lg hover:scale-105 transition-transform cursor-pointer"
+                        alt="Altar Paroquial Imbuia" loading="lazy" onclick="openLightbox(this.src)">
+                    <img src="Altares e portas/Altares Paroquiais Mãe e Rainha de Schoenstatt/altar_paroquial_fabricado_madeira_natural_matereducatrix_6.jpg"
+                        class="w-full h-64 object-cover rounded-xl shadow-lg hover:scale-105 transition-transform cursor-pointer"
+                        alt="Altar Paroquial Madeira Natural" loading="lazy" onclick="openLightbox(this.src)">
+                    <img src="Altares e portas/Altares Paroquiais Mãe e Rainha de Schoenstatt/altar_paroquial_faxinal_do_soturno_antes_da_restauracao_6.2.jpg"
+                        class="w-full h-64 object-cover rounded-xl shadow-lg hover:scale-105 transition-transform cursor-pointer"
+                        alt="Altar Paroquial Antes" loading="lazy" onclick="openLightbox(this.src)">
+                    <img src="Altares e portas/Altares Paroquiais Mãe e Rainha de Schoenstatt/altar_paroquial_faxinal_do_soturno_restaurado_6.3.jpg"
+                        class="w-full h-64 object-cover rounded-xl shadow-lg hover:scale-105 transition-transform cursor-pointer"
+                        alt="Altar Paroquial Restaurado" loading="lazy" onclick="openLightbox(this.src)">
+                    <img src="Altares e portas/Altares Paroquiais Mãe e Rainha de Schoenstatt/altar_paroquial_pronto_sem_acabamento_6.jpg"
+                        class="w-full h-64 object-cover rounded-xl shadow-lg hover:scale-105 transition-transform cursor-pointer"
+                        alt="Altar Paroquial Sem Acabamento" loading="lazy" onclick="openLightbox(this.src)">
+                </div>
+            </section>
+
+
+            <!-- 14. Outras Obras Exclusivas -->
+            <section>
+                <h2 class="text-2xl font-bold text-primary mb-8 border-b border-primary/20 pb-4">Outras Obras Exclusivas
+                </h2>
+                <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+                    <img src="Altares e portas/Outras Obras Exclusivas/altar_ivora_fabricado_exclusivo_8.jpg"
+                        class="w-full h-64 object-cover rounded-xl shadow-lg hover:scale-105 transition-transform cursor-pointer"
+                        alt="Altar Exclusivo" loading="lazy" onclick="openLightbox(this.src)">
+                    <img src="Altares e portas/Outras Obras Exclusivas/cruz_criada_e_fabricada_obra_exclusiva_8.jpg"
+                        class="w-full h-64 object-cover rounded-xl shadow-lg hover:scale-105 transition-transform cursor-pointer"
+                        alt="Cruz Exclusiva" loading="lazy" onclick="openLightbox(this.src)">
+                    <div class="col-span-1 sm:col-span-2 md:col-span-2">
+                        <video controls muted loop
+                            class="w-full aspect-video object-contain bg-black rounded-xl shadow-lg">
+                            <source
+                                src="Altares e portas/Outras Obras Exclusivas/Pia Batismal Criada e Fabricada Exclusiva Paróquia Nossa Senhora das Dores 8.mp4"
+                                type="video/mp4">
+                            Seu navegador não suporta vídeos.
+                        </video>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-background-dark text-white pt-20 border-t border-[#3E322C]">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12 mb-16">
+                <div>
+                    <img src="images/logo.png" alt="ELSONMTA Logo" class="h-20 w-auto mb-6 rounded-md">
+                    <p class="text-gray-400 leading-relaxed">Referência Nacional em Arte Sacra.<br>Fabricação e
+                        Restauração.</p>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold mb-6 text-primary">Links Rápidos</h4>
+                    <ul class="space-y-4">
+                        <li><a href="index.html" class="text-gray-400 hover:text-primary transition-colors">Início</a>
+                        </li>
+                        <li><a href="altares.html" class="text-gray-400 hover:text-primary transition-colors">Altares e
+                                Portas</a></li>
+                        <li><a href="vitrine.html"
+                                class="text-gray-400 hover:text-primary transition-colors">Vitrine</a></li>
+                        <li><a href="index.html#contato"
+                                class="text-gray-400 hover:text-primary transition-colors">Contato</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold mb-6 text-primary">Atendimento</h4>
+                    <ul class="space-y-4 text-gray-400">
+                        <li>Segunda a Sexta</li>
+                        <li>07:30 - 11:50</li>
+                        <li>13:00 - 17:30</li>
+                    </ul>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- MonteSite Badge -->
+        <div class="border-t border-[#3E322C] pt-8 bg-[#191512] mt-16 pb-0">
+            <div id="montesite-footer-badge"></div>
+            <script src="https://vaabpicspdbolvutnscp.supabase.co/functions/v1/get-footer-iframe"></script>
+        </div>
+    </footer>
+
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox"
+        class="fixed inset-0 z-[60] bg-black/95 hidden flex justify-center items-center opacity-0 transition-opacity duration-300"
+        onclick="closeLightbox()">
+
+        <!-- Close Button -->
+        <button class="absolute top-4 right-4 text-white hover:text-primary transition-colors p-2 z-[70]"
+            title="Fechar (Esc)">
+            <span class="material-symbols-outlined text-4xl">close</span>
+        </button>
+
+        <!-- Navigation Buttons -->
+        <button id="prev-btn"
+            class="absolute left-4 top-1/2 -translate-y-1/2 text-white hover:text-primary transition-colors p-2 z-[70] hidden sm:block"
+            onclick="event.stopPropagation(); prevItem()" title="Anterior (Seta Esquerda)">
+            <span class="material-symbols-outlined text-5xl font-light">chevron_left</span>
+        </button>
+
+        <button id="next-btn"
+            class="absolute right-4 top-1/2 -translate-y-1/2 text-white hover:text-primary transition-colors p-2 z-[70] hidden sm:block"
+            onclick="event.stopPropagation(); nextItem()" title="Próximo (Seta Direita)">
+            <span class="material-symbols-outlined text-5xl font-light">chevron_right</span>
+        </button>
+
+        <!-- Content Container -->
+        <div id="lightbox-content" class="relative max-w-[90%] max-h-[90vh] flex justify-center items-center"
+            onclick="event.stopPropagation()">
+            <!-- Image content will be injected here -->
+            <img id="lightbox-img" src="" alt="Ampliado"
+                class="max-w-full max-h-[90vh] object-contain rounded-lg shadow-2xl transform scale-95 transition-transform duration-300 hidden">
+            <!-- Video content will be injected here -->
+            <video id="lightbox-video" controls class="max-w-full max-h-[90vh] rounded-lg shadow-2xl hidden">
+                Your browser does not support the video tag.
+            </video>
+        </div>
+    </div>
+
+    <script>
+        const menuToggle = document.querySelector('.menu-toggle');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        menuToggle.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+            mobileMenu.classList.toggle('flex');
+        });
+
+        // --- Lightbox & Gallery Logic ---
+
+        const lightbox = document.getElementById('lightbox');
+        const lightboxImg = document.getElementById('lightbox-img');
+        const lightboxVideo = document.getElementById('lightbox-video');
+
+        // State
+        let galleryItems = [];
+        let currentIndex = -1;
+
+        // Initialize Gallery on Load
+        document.addEventListener('DOMContentLoaded', () => {
+            // Find all gallery items (Images with onclick="openLightbox" and Videos in the grid)
+            // Selector strategy: Look for images and videos inside the project sections
+            const sections = document.querySelectorAll('main section');
+
+            sections.forEach(section => {
+                const items = section.querySelectorAll('.grid img, .grid video');
+                items.forEach(item => {
+                    if (item.tagName.toLowerCase() === 'img') {
+                        // Check if it's a gallery image (has onclick openLightbox)
+                        if (item.getAttribute('onclick') && item.getAttribute('onclick').includes('openLightbox')) {
+                            galleryItems.push({
+                                type: 'image',
+                                src: item.src,
+                                alt: item.alt
+                            });
+                        }
+                    } else if (item.tagName.toLowerCase() === 'video') {
+                        // Find the source
+                        const source = item.querySelector('source');
+                        if (source) {
+                            galleryItems.push({
+                                type: 'video',
+                                src: source.src
+                            });
+                        }
+                    }
+                });
+            });
+        });
+
+        // Open Lightbox
+        // The HTML onclick sends the src directly. We'll use that to find the index.
+        window.openLightbox = function (src) {
+            // src acts as the identifier. Note: browsers resolve 'this.src' to absolute, 
+            // so we should match loosely or ensures standardisation.
+
+            // Normalize src for comparison (decodeURI in case of encoded spaces)
+            const targetSrc = decodeURI(src);
+
+            // Find index
+            currentIndex = galleryItems.findIndex(item => {
+                return decodeURI(item.src) === targetSrc;
+            });
+
+            if (currentIndex === -1) {
+                // Fallback if not found (shouldn't happen given the logic)
+                console.warn('Image not found in gallery index, opening standalone.');
+                showStandaloneImage(src);
+            } else {
+                showItem(currentIndex);
+            }
+
+            openModal();
+        };
+
+        function openModal() {
+            lightbox.classList.remove('hidden');
+            // Trigger reflow
+            void lightbox.offsetWidth;
+            lightbox.classList.remove('opacity-0');
+            document.body.style.overflow = 'hidden';
+        }
+
+        window.closeLightbox = function () {
+            lightbox.classList.add('opacity-0');
+
+            // Reset transforms
+            if (!lightboxImg.classList.contains('hidden')) {
+                lightboxImg.classList.remove('scale-100');
+                lightboxImg.classList.add('scale-95');
+            }
+
+            // Stop video if playing
+            if (!lightboxVideo.paused) {
+                lightboxVideo.pause();
+            }
+
+            setTimeout(() => {
+                lightbox.classList.add('hidden');
+                lightboxImg.src = '';
+                lightboxVideo.src = '';
+                lightboxImg.classList.add('hidden');
+                lightboxVideo.classList.add('hidden');
+                document.body.style.overflow = '';
+            }, 300);
+        };
+
+        function showItem(index) {
+            if (index < 0 || index >= galleryItems.length) return;
+            currentIndex = index;
+            const item = galleryItems[index];
+
+            // Reset media
+            lightboxImg.classList.add('hidden');
+            lightboxImg.classList.remove('scale-100');
+            lightboxImg.classList.add('scale-95');
+
+            lightboxVideo.classList.add('hidden');
+            lightboxVideo.pause();
+            lightboxVideo.src = '';
+
+            if (item.type === 'image') {
+                lightboxImg.src = item.src;
+                lightboxImg.alt = item.alt || 'Imagem Galeria';
+                lightboxImg.classList.remove('hidden');
+
+                // Animation
+                requestAnimationFrame(() => {
+                    lightboxImg.classList.remove('scale-95');
+                    lightboxImg.classList.add('scale-100');
+                });
+
+            } else if (item.type === 'video') {
+                lightboxVideo.src = item.src;
+                lightboxVideo.classList.remove('hidden');
+                lightboxVideo.play().catch(e => console.log('Autoplay prevented', e));
+            }
+        }
+
+        // Navigation
+        window.prevItem = function () {
+            if (currentIndex > 0) {
+                showItem(currentIndex - 1);
+            } else {
+                // Loop to end
+                showItem(galleryItems.length - 1);
+            }
+        };
+
+        window.nextItem = function () {
+            if (currentIndex < galleryItems.length - 1) {
+                showItem(currentIndex + 1);
+            } else {
+                // Loop to start
+                showItem(0);
+            }
+        };
+
+        // Fallback for standalone open (if index logic fails)
+        function showStandaloneImage(src) {
+            lightboxImg.src = src;
+            lightboxImg.classList.remove('hidden');
+            lightboxVideo.classList.add('hidden');
+            requestAnimationFrame(() => {
+                lightboxImg.classList.remove('scale-95');
+                lightboxImg.classList.add('scale-100');
+            });
+        }
+
+        // Keyboard Navigation
+        document.addEventListener('keydown', (e) => {
+            if (lightbox.classList.contains('hidden')) return;
+
+            if (e.key === 'Escape') closeLightbox();
+            if (e.key === 'ArrowLeft') prevItem();
+            if (e.key === 'ArrowRight') nextItem();
+        });
+    </script>
+</body>
+
+</html>
